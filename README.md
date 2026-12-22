@@ -1,77 +1,81 @@
-<p align="center">
-  <a href="https://github.com/LwkMoon">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=db61a2&fontSize=54&height=90&width=570&text=Hello!%20I'm%20Moon" alt="Hello! I&#39;m Moon" />
-  </a>
-</p>
+<!-- Drawn by profile/render.mjs. Edit profile/config.json, not this file. -->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=30&pause=1000&color=a371f7&center=true&vCenter=true&width=430&height=44&lines=A%20Full-Stack%20Developer;Turning%20caffeine%20into%20code" alt="Typing headlines" />
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/hero-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/hero-light.svg"><img src="profile/cards/hero-dark.svg" width="100%" alt="LwkMoon, Full-stack developer. A pixel portrait in front of tonight's moon, a waxing gibbous."></picture>
 </p>
-
-### About Me
-
-Independent Full-Stack Developer | Websites, Web Apps & Custom Tools <br>
-Frontend: HTML, CSS, JavaScript, TypeScript, React, Vite, Tailwind CSS <br>
-Backend: Python, Flask, REST APIs, SQL/SQLite, Authentication & Database Design <br>
-Building practical software, from open-source tools to custom applications. <br>
-Beyond the web: Discord bots (discord.py) & Minecraft plugins (Java, Spigot/Paper).
-
-> &nbsp;Fun fact: **I once coded a FlipFlop**
-
-### Tech Stack
-
-<p align="left">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=black" alt="Supabase" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-  <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Google Cloud" />
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" alt="Netlify" />
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=vscodium&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
-</p>
-
-### GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://lwkmoon-stats.vercel.app/api?username=LwkMoon&show_icons=true&theme=tokyonight&title_color=db61a2&icon_color=db61a2&hide_border=true&bg_color=00000000&count_private=true&include_all_commits=true&v=3" alt="stats" />
-  <img height="165" src="https://lwkmoon-stats.vercel.app/api/top-langs/?username=LwkMoon&layout=compact&theme=tokyonight&title_color=db61a2&icon_color=db61a2&hide_border=true&bg_color=00000000&langs_count=8&v=3" alt="top langs" />
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/log-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/log-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/log-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/log-light.svg"><img src="profile/cards/log-dark.svg" width="100%" alt="About, as a git log: build websites, web apps, bots and plugins (now); release LwkNotch, LwkCast and LwkExplorer (Dec 2026); publish lwkmoon, Lwkfall and Lwkripple on npm (Nov 2026); write a novel, The Reason We Give (side quest); co-build ThePurge, a blood moon for Minecraft (side quest); code a FlipFlop, once (side quest); get SlopScan featured on jxxy.net (Oct 2026); start shipping open source with FrontAge (Aug 2026)."></picture>
 </p>
-
-### Connect With Me
-
-<p align="left">
-  <a href="https://www.lwkmoon.dev" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://instagram.com/lwk.yours" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="mailto:moosamughal231@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
-
-### Contribution Graph
 
 <p align="center">
-  <img width="100%" src="https://lwkmoon-graph.vercel.app/graph?username=LwkMoon&bg_color=00000000&color=db61a2&line=db61a2&point=c9d1d9&area=true&hide_border=true&days=60&v=3" alt="activity graph" />
+<a href="https://github.com/LwkMoon/LwkNotch"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-lwknotch-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-lwknotch-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lwknotch-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-lwknotch-light.svg"><img src="profile/cards/project-lwknotch-dark.svg" width="50%" alt="LwkNotch: A Dynamic Island style notch for Windows. One native exe, 0% CPU when idle. Rust, Win32, Direct2D."></picture></a><a href="https://github.com/LwkMoon/LwkExplorer"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-lwkexplorer-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-lwkexplorer-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lwkexplorer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-lwkexplorer-light.svg"><img src="profile/cards/project-lwkexplorer-dark.svg" width="50%" alt="LwkExplorer: A file explorer that never waits for the disk. Built for slow Windows PCs. Rust, egui, Win32."></picture></a>
 </p>
-
-### Dev Quote
 
 <p align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Dev quote" />
+<a href="https://github.com/LwkMoon/SlopScan"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-slopscan-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-slopscan-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-slopscan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-slopscan-light.svg"><img src="profile/cards/project-slopscan-dark.svg" width="50%" alt="SlopScan: Scans a site or repo and shows, line by line, why it feels generic. Python, CLI, Typer."></picture></a><a href="https://github.com/LwkMoon/LwkCast"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-lwkcast-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-lwkcast-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-lwkcast-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-lwkcast-light.svg"><img src="profile/cards/project-lwkcast-dark.svg" width="50%" alt="LwkCast: Draw symbols in the air to cast spells. A browser game with hand tracking. TypeScript, Canvas, MediaPipe."></picture></a>
 </p>
 
----
-<p align="center"><i> By <a href="https://github.com/LwkMoon">LwkMoon</a></i></p>
+<p align="center">
+<a href="https://github.com/LwkMoon/FrontAge"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-frontage-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-frontage-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-frontage-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-frontage-light.svg"><img src="profile/cards/project-frontage-dark.svg" width="50%" alt="FrontAge: Generates polished starter sites for businesses, portfolios and dashboards. Python, React, Flask."></picture></a><a href="https://github.com/LwkMoon/Recurly"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/project-recurly-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/project-recurly-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-recurly-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/project-recurly-light.svg"><img src="profile/cards/project-recurly-dark.svg" width="50%" alt="Recurly: A private subscription tracker that reminds you why you signed up. TypeScript, React, FastAPI."></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="869 contributions in the last year, on 232 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 1 days."></picture>
+</p>
+
+<p align="center">
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 200 commits, 6 PRs, 3 issues, 21 stars, 12 repos. Languages: Rust 29%, TypeScript 27%, Python 15%, C# 12%, Kotlin 10%, CSS 3%, Other 4%."></picture>
+</p>
+
+<p align="center">
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stack-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stack-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stack-light.svg"><img src="profile/cards/stack-dark.svg" width="100%" alt="Stack: Rust, TypeScript, JavaScript, Python, Kotlin, Java, React, Next.js, Node.js, Flask, FastAPI, Tailwind, Vite, HTML5, CSS, Supabase, PostgreSQL, MySQL, MongoDB, SQLite, Git, Linux, Vercel, Cloudflare."></picture>
+</p>
+
+Play this profile in your terminal, moon included:
+
+```bash
+npx lwkmoon
+```
+
+<details>
+<summary>More builds, and this page as plain text</summary>
+
+<br>
+
+**LwkMoon** · Full-stack developer · Pakistan
+
+**Featured**
+
+- [LwkNotch](https://github.com/LwkMoon/LwkNotch): A Dynamic Island style notch for Windows. One native exe, 0% CPU when idle. (Rust)
+- [LwkExplorer](https://github.com/LwkMoon/LwkExplorer): A file explorer that never waits for the disk. Built for slow Windows PCs. (Rust)
+- [SlopScan](https://github.com/LwkMoon/SlopScan): Scans a site or repo and shows, line by line, why it feels generic. (Python)
+- [LwkCast](https://github.com/LwkMoon/LwkCast): Draw symbols in the air to cast spells. A browser game with hand tracking. (TypeScript)
+- [FrontAge](https://github.com/LwkMoon/FrontAge): Generates polished starter sites for businesses, portfolios and dashboards. (Python)
+- [Recurly](https://github.com/LwkMoon/Recurly): A private subscription tracker that reminds you why you signed up. (TypeScript)
+
+**More**
+
+- [FlowCommand](https://github.com/LwkMoon/FlowCommand): a voice driven command palette for Windows (C#)
+- [Aven](https://github.com/LwkMoon/Aven): an Android app that adds a mindful pause before distracting apps (Kotlin)
+- [Lwkfall](https://github.com/LwkMoon/Lwkfall): falling leaves, sakura, snow and embers for any website (TypeScript)
+- [Lwkripple](https://github.com/LwkMoon/Lwkripple): water ripples for any element on a page (TypeScript)
+- [ProjectXRay](https://github.com/LwkMoon/ProjectXRay): turns a codebase into an interactive map (Python)
+
+**Stack**
+
+Rust, TypeScript, JavaScript, Python, Kotlin, Java, React, Next.js, Node.js, Flask, FastAPI, Tailwind, Vite, HTML5, CSS, Supabase, PostgreSQL, MySQL, MongoDB, SQLite, Git, Linux, Vercel, Cloudflare
+
+**Find me**
+
+[Portfolio](https://www.lwkmoon.dev) · [Instagram](https://instagram.com/lwk.yours) · [npm](https://www.npmjs.com/package/lwkmoon) · [Contact](mailto:moosamughal231@gmail.com)
+
+</details>
+
+<p align="center">
+<a href="https://www.lwkmoon.dev"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/link-portfolio-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/link-portfolio-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-portfolio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-portfolio-light.svg"><img src="profile/cards/link-portfolio-dark.svg" width="25%" alt="Portfolio"></picture></a><a href="https://instagram.com/lwk.yours"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/link-instagram-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/link-instagram-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-instagram-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-instagram-light.svg"><img src="profile/cards/link-instagram-dark.svg" width="25%" alt="Instagram"></picture></a><a href="https://www.npmjs.com/package/lwkmoon"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/link-npm-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/link-npm-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-npm-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-npm-light.svg"><img src="profile/cards/link-npm-dark.svg" width="25%" alt="npm"></picture></a><a href="mailto:moosamughal231@gmail.com"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/link-contact-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/link-contact-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-contact-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/link-contact-light.svg"><img src="profile/cards/link-contact-dark.svg" width="25%" alt="Contact"></picture></a>
+</p>
+
+<p align="center">
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/footer-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/footer-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="The moon for the next 8 nights, starting with a waxing gibbous. git push origin main. Everything up-to-date."></picture>
+</p>

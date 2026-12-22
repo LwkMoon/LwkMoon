@@ -1,0 +1,46 @@
+{
+  "login": "LwkMoon",
+  "name": "LWKMOON",
+  "role": "Full-stack developer",
+  "tagline": "Building things that get used.",
+  "place": "Pakistan",
+  "log": [
+    { "msg": "build websites, web apps, bots and plugins", "when": "now" },
+    { "msg": "release LwkNotch, LwkCast and LwkExplorer", "when": "Dec 2026" },
+    { "msg": "publish lwkmoon, Lwkfall and Lwkripple on npm", "when": "Nov 2026" },
+    { "msg": "write a novel, The Reason We Give", "when": "side quest", "side": true },
+    { "msg": "co-build ThePurge, a blood moon for Minecraft", "when": "side quest", "side": true },
+    { "msg": "code a FlipFlop, once", "when": "side quest", "side": true },
+    { "msg": "get SlopScan featured on jxxy.net", "when": "Oct 2026" },
+    { "msg": "start shipping open source with FrontAge", "when": "Aug 2026" }
+  ],
+  "stack": [
+    ["rust", "Rust"], ["typescript", "TypeScript"], ["javascript", "JavaScript"], ["python", "Python"],
+    ["kotlin", "Kotlin"], ["openjdk", "Java"], ["react", "React"], ["nextdotjs", "Next.js"],
+    ["nodedotjs", "Node.js"], ["flask", "Flask"], ["fastapi", "FastAPI"], ["tailwindcss", "Tailwind"],
+    ["vite", "Vite"], ["html5", "HTML5"], ["css", "CSS"], ["supabase", "Supabase"],
+    ["postgresql", "PostgreSQL"], ["mysql", "MySQL"], ["mongodb", "MongoDB"], ["sqlite", "SQLite"],
+    ["git", "Git"], ["linux", "Linux"], ["vercel", "Vercel"], ["cloudflare", "Cloudflare"]
+  ],
+  "projects": [
+    { "repo": "LwkNotch", "scene": "notch", "short": "A Dynamic Island for Windows", "text": "A Dynamic Island style notch for Windows. One native exe, 0% CPU when idle.", "lang": "Rust", "tags": ["Win32", "Direct2D"] },
+    { "repo": "LwkExplorer", "scene": "explorer", "short": "A fast file explorer for slow PCs", "text": "A file explorer that never waits for the disk. Built for slow Windows PCs.", "lang": "Rust", "tags": ["egui", "Win32"] },
+    { "repo": "SlopScan", "scene": "slop", "short": "Finds generic design and code", "text": "Scans a site or repo and shows, line by line, why it feels generic.", "lang": "Python", "tags": ["CLI", "Typer"] },
+    { "repo": "LwkCast", "scene": "cast", "short": "Cast spells with your webcam", "text": "Draw symbols in the air to cast spells. A browser game with hand tracking.", "lang": "TypeScript", "tags": ["Canvas", "MediaPipe"] },
+    { "repo": "FrontAge", "scene": "frontage", "short": "Generates starter websites", "text": "Generates polished starter sites for businesses, portfolios and dashboards.", "lang": "Python", "tags": ["React", "Flask"] },
+    { "repo": "Recurly", "scene": "recurly", "short": "Tracks subscriptions privately", "text": "A private subscription tracker that reminds you why you signed up.", "lang": "TypeScript", "tags": ["React", "FastAPI"] }
+  ],
+  "more": [
+    { "name": "FlowCommand", "url": "https://github.com/LwkMoon/FlowCommand", "text": "a voice driven command palette for Windows (C#)" },
+    { "name": "Aven", "url": "https://github.com/LwkMoon/Aven", "text": "an Android app that adds a mindful pause before distracting apps (Kotlin)" },
+    { "name": "Lwkfall", "url": "https://github.com/LwkMoon/Lwkfall", "text": "falling leaves, sakura, snow and embers for any website (TypeScript)" },
+    { "name": "Lwkripple", "url": "https://github.com/LwkMoon/Lwkripple", "text": "water ripples for any element on a page (TypeScript)" },
+    { "name": "ProjectXRay", "url": "https://github.com/LwkMoon/ProjectXRay", "text": "turns a codebase into an interactive map (Python)" }
+  ],
+  "links": [
+    { "id": "portfolio", "icon": "moon", "label": "Portfolio", "url": "https://www.lwkmoon.dev" },
+    { "id": "instagram", "icon": "instagram", "label": "Instagram", "url": "https://instagram.com/lwk.yours" },
+    { "id": "npm", "icon": "npm", "label": "npm", "url": "https://www.npmjs.com/package/lwkmoon" },
+    { "id": "contact", "icon": "mail", "label": "Contact", "url": "mailto:moosamughal231@gmail.com" }
+  ]
+}
