@@ -21,11 +21,15 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="870 contributions in the last year, on 233 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 2 days."></picture>
+<a href="https://github.com/LwkMoon/LwkNotch/releases/tag/v0.3.0"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/releases-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/releases-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/releases-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/releases-light.svg"><img src="profile/cards/releases-dark.svg" width="100%" alt="Latest releases: LwkNotch v0.3.0, 17 Dec 2026; LwkExplorer v0.1.1, 16 Dec 2026; Lwkripple v0.1.0, 8 Nov 2026."></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 201 commits, 6 PRs, 3 issues, 21 stars, 12 repos. Languages: Rust 29%, TypeScript 27%, Python 15%, C# 12%, Kotlin 10%, CSS 3%, Other 4%."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="879 contributions in the last year, on 233 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 2 days."></picture>
+</p>
+
+<p align="center">
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 210 commits, 6 PRs, 3 issues, 21 stars, 12 repos. Languages: Rust 29%, TypeScript 27%, Python 15%, C# 12%, Kotlin 10%, CSS 3%, Other 4%."></picture>
 </p>
 
 <p align="center">
