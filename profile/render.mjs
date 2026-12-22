@@ -1,7 +1,7 @@
 // Draws every card in four versions (dark, light, and phone sizes) and writes README.md.
 import { existsSync, mkdirSync, readFileSync, readdirSync, unlinkSync, writeFileSync } from 'node:fs';
 import { THEMES, esc } from './lib.mjs';
-import { footer, hero, link, log, project, stack, stats, year } from './cards.mjs';
+import { footer, hero, link, log, project, releases, stack, stats, year } from './cards.mjs';
 
 const at = (p) => new URL(p, import.meta.url);
 const cfg = JSON.parse(readFileSync(at('config.json'), 'utf8'));
@@ -20,6 +20,7 @@ const cards = {
   hero: { draw: hero(cfg, now), width: '100%' },
   log: { draw: log(cfg), width: '100%' },
   ...Object.fromEntries(cfg.projects.map((p, i) => [`project-${p.repo.toLowerCase()}`, { draw: project(p, i, data), width: '50%', url: repoUrl(p.repo) }])),
+  ...(data.releases?.length ? { releases: { draw: releases(data.releases), width: '100%', url: data.releases[0].url } } : {}),
   year: { draw: year(data), width: '100%' },
   stats: { draw: stats(data), width: '100%' },
   stack: { draw: stack(cfg), width: '100%' },
@@ -60,7 +61,7 @@ ${row(['hero'])}
 ${row(['log'])}
 
 ${pairs.join('\n\n')}
-
+${tag.releases ? `\n${row(['releases'])}\n` : ''}
 ${row(['year'])}
 
 ${row(['stats'])}

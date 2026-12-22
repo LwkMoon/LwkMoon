@@ -3,7 +3,7 @@ import { createHash } from 'node:crypto';
 import { LOOP, PORTRAIT, anim, card, icon, moonCells, moonPhase, prompt, px, r2, rng, text, wrap } from './lib.mjs';
 import { SCENE_CSS, scene } from './scenes.mjs';
 
-const GLYPHS = {
+export const GLYPHS = {
   A: '01110 10001 10001 11111 10001 10001 10001', B: '11110 10001 10001 11110 10001 10001 11110', C: '01110 10001 10000 10000 10000 10001 01110',
   D: '11110 10001 10001 10001 10001 10001 11110', E: '11111 10000 10000 11110 10000 10000 11111', F: '11111 10000 10000 11110 10000 10000 10000',
   G: '01110 10001 10000 10111 10001 10001 01110', H: '10001 10001 10001 11111 10001 10001 10001', I: '11111 00100 00100 00100 00100 00100 11111',
@@ -19,10 +19,14 @@ const MONTHS = 'Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec'.split(' ');
 const monthOf = (iso) => MONTHS[Number(iso.slice(5, 7)) - 1];
 const day = (iso) => `${Number(iso.slice(8))} ${monthOf(iso)}`;
 
+export const nameCss = (t) => `.n{animation:n ${LOOP}s ease-out infinite both}@keyframes n{0%{opacity:0;fill:${t.flash};stroke:${t.flash}}2%{opacity:1;fill:${t.flash};stroke:${t.flash}}7%,48%{opacity:1;fill:${t.accent};stroke:${t.accent}}50%{fill:${t.flash};stroke:${t.flash}}54%,94%{opacity:1;fill:${t.accent};stroke:${t.accent}}98%,100%{opacity:0;fill:${t.accent};stroke:${t.accent}}}`;
+
 export function hero(cfg, now) {
   const phase = moonPhase(now);
   const title = `${cfg.login}, ${cfg.role}. A pixel portrait in front of tonight's moon, a ${phase.name}.`;
   return (t, m) => {
+    const full = phase.name === 'full moon';
+    const dark = phase.name === 'new moon';
     const [w, h] = m ? [720, 1010] : [1280, 500];
     const n = PORTRAIT.length;
     const p = (m ? 648 : 492) / n;
@@ -34,12 +38,24 @@ export function hero(cfg, now) {
 
     // stars
     const rand = rng('stars');
-    for (let i = 0; i < 40; i++) {
+    for (let i = 0; i < (dark ? 150 : 40); i++) {
       const x = rand() * w;
       const y = rand() * (m ? 660 : h);
       const onSuit = x < ox + n * p && y > oy + 0.78 * n * p;
       const clear = !onSuit && x > 24 && x < w - 24 && y > 20 && Math.hypot(x - ox - mx * p, y - oy - my * p) > (mr + 3) * p;
       if (clear && (m || x < 500 || y < 84 || y > 440)) body += px([[0, 0]], 6, t.sq[2 + Math.floor(rand() * 2)], { ox: x, oy: y, cls: 'tw', delay: -rand() * 5 });
+    }
+
+    // on full moon nights a halo of loose squares breathes around the moon
+    if (full) {
+      const halo = rng('halo');
+      const rings = [[], [], [], []];
+      for (let y = -12; y < n; y++) for (let x = -12; x < n + 12; x++) {
+        const d = Math.hypot(x - mx, y - my) / mr;
+        if (d < 1.05 || d > 1.42 || PORTRAIT[y]?.[x] > '.' || (!m && ox + x * p > 500)) continue;
+        if (halo() > 0.3 + (d - 1.05) * 1.9) rings[Math.min(3, Math.floor((d - 1.05) / 0.093))].push([x, y]);
+      }
+      rings.forEach((cells, i) => { body += px(cells.filter((_, k) => k % (2 + i) === 0), p, t.sq[i < 2 ? 2 : 1], { ox, oy, gap: p * 0.25, cls: 'tw', delay: i * 0.6 - 5 }); });
     }
 
     // moon, keeping a one square gap around the portrait
@@ -86,7 +102,7 @@ export function hero(cfg, now) {
     }
 
     const ty = ny + np * 9;
-    const moonLine = `Tonight: ${phase.name}, ${phase.lit}% lit`;
+    const moonLine = full ? 'Tonight: full moon. Look up.' : dark ? 'Tonight: new moon. Stars only.' : `Tonight: ${phase.name}, ${phase.lit}% lit`;
     if (m) {
       body += text(nx, ty + 56, cfg.role, { size: 36, fill: t.text, bold: true });
       body += text(nx, ty + 100, cfg.tagline, { size: 27, fill: t.sub });
@@ -99,8 +115,8 @@ export function hero(cfg, now) {
     }
     return card({
       w, h, t, title, body,
-      defs: `<radialGradient id="g"><stop offset="0" stop-color="${t.glow}" stop-opacity="${t.glowOpacity}"/><stop offset="1" stop-color="${t.glow}" stop-opacity="0"/></radialGradient>`,
-      css: `.n{animation:n ${LOOP}s ease-out infinite both}@keyframes n{0%{opacity:0;fill:${t.flash};stroke:${t.flash}}2%{opacity:1;fill:${t.flash};stroke:${t.flash}}7%,48%{opacity:1;fill:${t.accent};stroke:${t.accent}}50%{fill:${t.flash};stroke:${t.flash}}54%,94%{opacity:1;fill:${t.accent};stroke:${t.accent}}98%,100%{opacity:0;fill:${t.accent};stroke:${t.accent}}}`,
+      defs: `<radialGradient id="g"><stop offset="0" stop-color="${t.glow}" stop-opacity="${phase.name === 'full moon' ? t.glowOpacity * 2 : phase.name === 'new moon' ? 0 : t.glowOpacity}"/><stop offset="1" stop-color="${t.glow}" stop-opacity="0"/></radialGradient>`,
+      css: nameCss(t),
     });
   };
 }
@@ -332,6 +348,32 @@ export function project(p, i, data) {
       body += px([[0, 0]], 18, t.accent, { ox: pad, oy: h - 45 }) + text(pad + 28, h - 30, [p.lang, ...p.tags].join(' · '), { size: 21, fill: t.text });
     }
     return card({ w, h, t, title, body, css: SCENE_CSS, slot: [i % 2, 2, m ? 16 : 24] });
+  };
+}
+
+export function releases(list) {
+  const title = `Latest releases: ${list.map((r) => `${r.repo} ${r.tag}, ${day(r.date)} ${r.date.slice(0, 4)}`).join('; ')}.`;
+  return (t, m) => {
+    const w = m ? 720 : 1280;
+    const pad = m ? 36 : 44;
+    const size = m ? 27 : 24;
+    const step = m ? 88 : 52;
+    let body = prompt(t, pad, m ? 60 : 62, 'gh release list', size);
+    list.forEach((r, i) => {
+      const y = (m ? 118 : 118) + i * step;
+      const date = `${day(r.date)} ${r.date.slice(0, 4)}`;
+      let g = px([[0, 0]], 20, i ? t.sq[2] : t.accent, { ox: pad, oy: y - 16 });
+      g += text(pad + 34, y, r.repo, { size, fill: t.text, bold: !i });
+      if (m) g += text(pad + 34, y + 34, date, { size: 24, fill: t.sub }) + text(w - pad, y, r.tag, { size, fill: t.accent, anchor: 'end' });
+      else {
+        g += text(pad + 270, y, r.tag, { size, fill: t.accent });
+        if (!i) g += text(pad + 270 + (r.tag.length + 2) * size * 0.6, y, 'latest', { size, fill: t.sub });
+        g += text(w - pad, y, date, { size, fill: t.sub, anchor: 'end' });
+      }
+      body += `<g${anim('e', 0.2 + i * 0.35)}>${g}</g>`;
+    });
+    const h = 118 + (list.length - 1) * step + (m ? 70 : 40);
+    return card({ w, h, t, title, body });
   };
 }
 

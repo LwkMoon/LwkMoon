@@ -19,7 +19,7 @@ const query = `query($login: String!, $prs: String!, $issues: String!) {
     }
     repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC, isFork: false) {
       totalCount
-      nodes { name stargazerCount languages(first: 20) { edges { size node { name } } } }
+      nodes { name stargazerCount releases(first: 1, orderBy: { field: CREATED_AT, direction: DESC }) { nodes { tagName publishedAt url isDraft } } languages(first: 20) { edges { size node { name } } } }
     }
   }
   prs: search(query: $prs, type: ISSUE) { issueCount }
@@ -52,6 +52,10 @@ try {
     stars: user.repositories.nodes.reduce((n, r) => n + r.stargazerCount, 0),
     repoStars: Object.fromEntries(user.repositories.nodes.map((r) => [r.name, r.stargazerCount])),
     languages: Object.fromEntries(Object.entries(languages).sort((a, b) => b[1] - a[1])),
+    releases: user.repositories.nodes
+      .flatMap((r) => r.releases.nodes.filter((x) => x.publishedAt && !x.isDraft).map((x) => ({ repo: r.name, tag: x.tagName, date: x.publishedAt.slice(0, 10), url: x.url })))
+      .sort((a, b) => b.date.localeCompare(a.date))
+      .slice(0, 3),
     weeks: cal.weeks.map((w) => w.contributionDays.map((d) => [d.date, d.contributionCount])),
   };
   mkdirSync(at('data/'), { recursive: true });

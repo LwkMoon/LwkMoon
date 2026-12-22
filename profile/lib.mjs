@@ -101,7 +101,7 @@ export function moonPhase(date) {
   const Mp = 134.9633964 + 477198.8675055 * T;
   const e = D + 6.289 * Math.sin(Mp * rad) - 2.1 * Math.sin(M * rad) + 1.274 * Math.sin((2 * D - Mp) * rad) + 0.658 * Math.sin(2 * D * rad);
   const angle = ((e % 360) + 360) % 360;
-  const names = [[6, 'new moon'], [84, 'waxing crescent'], [96, 'first quarter'], [174, 'waxing gibbous'], [186, 'full moon'], [264, 'waning gibbous'], [276, 'last quarter'], [354, 'waning crescent'], [361, 'new moon']];
+  const names = [[7.7, 'new moon'], [82.3, 'waxing crescent'], [97.7, 'first quarter'], [172.3, 'waxing gibbous'], [187.7, 'full moon'], [262.3, 'waning gibbous'], [277.7, 'last quarter'], [352.3, 'waning crescent'], [361, 'new moon']];
   return { angle, lit: Math.round((1 - Math.cos(angle * rad)) * 50), name: names.find(([max]) => angle < max)[1] };
 }
 
