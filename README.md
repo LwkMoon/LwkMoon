@@ -1,7 +1,7 @@
 <!-- Drawn by profile/render.mjs. Edit profile/config.json, not this file. -->
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/hero-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/hero-light.svg"><img src="profile/cards/hero-dark.svg" width="100%" alt="LwkMoon, Full-stack developer. A pixel portrait in front of tonight's moon, a full moon."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/hero-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/hero-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/hero-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/hero-light.svg"><img src="profile/cards/hero-dark.svg" width="100%" alt="LwkMoon, Full-stack developer. A pixel portrait in front of tonight's moon, a waning gibbous."></picture>
 </p>
 
 <p align="center">
@@ -21,15 +21,15 @@
 </p>
 
 <p align="center">
-<a href="https://github.com/LwkMoon/LwkBuddy/releases/tag/v0.3.0"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/releases-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/releases-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/releases-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/releases-light.svg"><img src="profile/cards/releases-dark.svg" width="100%" alt="Latest releases: LwkBuddy v0.3.0, 23 Dec 2026; LwkNotch v0.3.0, 17 Dec 2026; LwkExplorer v0.1.1, 16 Dec 2026."></picture></a>
+<a href="https://github.com/LwkMoon/LwkBuddy/releases/tag/v0.4.0"><picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/releases-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/releases-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/releases-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/releases-light.svg"><img src="profile/cards/releases-dark.svg" width="100%" alt="Latest releases: LwkBuddy v0.4.0, 24 Dec 2026; LwkNotch v0.3.0, 17 Dec 2026; LwkExplorer v0.1.1, 16 Dec 2026."></picture></a>
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="895 contributions in the last year, on 234 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 3 days."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="899 contributions in the last year, on 235 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 4 days."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 218 commits, 6 PRs, 3 issues, 22 stars, 13 repos. Languages: Rust 29%, TypeScript 23%, Python 13%, JavaScript 12%, C# 10%, Kotlin 8%, Other 5%."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 220 commits, 6 PRs, 3 issues, 22 stars, 13 repos. Languages: Rust 29%, TypeScript 23%, JavaScript 13%, Python 13%, C# 10%, Kotlin 8%, Other 4%."></picture>
 </p>
 
 <p align="center">
@@ -81,5 +81,5 @@ Rust, TypeScript, JavaScript, Python, Kotlin, Java, React, Next.js, Node.js, Fla
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/footer-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/footer-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="The moon for the next 8 nights, starting with a full moon. git push origin main. Everything up-to-date."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/footer-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/footer-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/footer-light.svg"><img src="profile/cards/footer-dark.svg" width="100%" alt="The moon for the next 8 nights, starting with a waning gibbous. git push origin main. Everything up-to-date."></picture>
 </p>
