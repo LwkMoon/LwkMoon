@@ -25,7 +25,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="1439 contributions in the last year, on 237 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 9 days."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="1440 contributions in the last year, on 237 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 9 days."></picture>
 </p>
 
 <p align="center">
