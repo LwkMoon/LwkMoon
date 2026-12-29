@@ -5,7 +5,7 @@
   "tagline": "Building things that get used.",
   "place": "Pakistan",
   "log": [
-    { "msg": "build websites, web apps, bots and plugins", "when": "now" },
+    { "msg": "build Windows apps, Android apps and websites", "when": "now" },
     { "msg": "release LwkNotch, LwkCast and LwkExplorer", "when": "Dec 2026" },
     { "msg": "publish lwkmoon, Lwkfall and Lwkripple on npm", "when": "Nov 2026" },
     { "msg": "write a novel, The Reason We Give", "when": "side quest", "side": true },

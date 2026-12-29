@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/log-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/log-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/log-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/log-light.svg"><img src="profile/cards/log-dark.svg" width="100%" alt="About, as a git log: build websites, web apps, bots and plugins (now); release LwkNotch, LwkCast and LwkExplorer (Dec 2026); publish lwkmoon, Lwkfall and Lwkripple on npm (Nov 2026); write a novel, The Reason We Give (side quest); co-build ThePurge, a blood moon for Minecraft (side quest); code a FlipFlop, once (side quest); get SlopScan featured on jxxy.net (Oct 2026); start shipping open source with FrontAge (Aug 2026)."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/log-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/log-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/log-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/log-light.svg"><img src="profile/cards/log-dark.svg" width="100%" alt="About, as a git log: build Windows apps, Android apps and websites (now); release LwkNotch, LwkCast and LwkExplorer (Dec 2026); publish lwkmoon, Lwkfall and Lwkripple on npm (Nov 2026); write a novel, The Reason We Give (side quest); co-build ThePurge, a blood moon for Minecraft (side quest); code a FlipFlop, once (side quest); get SlopScan featured on jxxy.net (Oct 2026); start shipping open source with FrontAge (Aug 2026)."></picture>
 </p>
 
 <p align="center">
