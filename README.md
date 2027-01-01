@@ -25,11 +25,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="1456 contributions in the last year, on 239 days. Longest streak 11 days, 20 Jan to 30 Jan. Current streak 11 days."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/year-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/year-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/year-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/year-light.svg"><img src="profile/cards/year-dark.svg" width="100%" alt="1504 contributions in the last year, on 240 days. Longest streak 12 days, 21 Dec to 1 Jan. Current streak 12 days."></picture>
 </p>
 
 <p align="center">
-<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 306 commits, 6 PRs, 3 issues, 24 stars, 16 repos. Languages: Rust 38%, TypeScript 18%, JavaScript 12%, Kotlin 10%, Python 10%, C# 7%, Other 5%."></picture>
+<picture><source media="(max-width:600px) and (prefers-color-scheme:dark)" srcset="profile/cards/stats-phone-dark.svg"><source media="(max-width:600px)" srcset="profile/cards/stats-phone-light.svg"><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="profile/cards/stats-light.svg"><img src="profile/cards/stats-dark.svg" width="100%" alt="Public GitHub numbers: 352 commits, 7 PRs, 3 issues, 24 stars, 16 repos. Languages: Rust 46%, JavaScript 17%, TypeScript 12%, Python 8%, Kotlin 7%, C# 5%, Other 5%."></picture>
 </p>
 
 <p align="center">
